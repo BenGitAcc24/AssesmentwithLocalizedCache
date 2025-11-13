@@ -1,0 +1,13 @@
+# src/main/resources/application.yml
+server:
+  port: 8080
+
+app:
+  cache:
+    dir: cache/weather
+    ttlSeconds: 600  # 10 minutes
+  # Replace with your provider settings. For demo, we'll mock if API key not set.
+  weatherApi:
+    baseUrl: https://api.open-meteo.com/v1/forecast
+    # If you use OpenWeather or another provider, add those here
+    apiKey: ""  # optional for providers that require a key
